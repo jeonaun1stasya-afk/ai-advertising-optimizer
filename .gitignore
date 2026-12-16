@@ -1,0 +1,11 @@
+# Дані завантажуються окремо (див. README): 1,3 ГБ, ліцензії Criteo/iPinYou
+data/
+# Робочі копії графіків для презентації
+presentation/
+# Сценарний розрахунок для стороннього сайту — не публікуємо
+tehnodim/
+# Службове
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+quick_run.ipynb
